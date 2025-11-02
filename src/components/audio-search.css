@@ -1,0 +1,497 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===============================
+   🌌 Blue → Teal → Green Animated Gradient
+   =============================== */
+:root{
+  --accent-1: #00ffc8;
+  --accent-2: #7de0ff;
+  --glass-bg: rgba(10,20,25,0.6);
+  --muted: rgba(255,255,255,0.12);
+  --card: rgba(255,255,255,0.04);
+  --glass-border: rgba(255,255,255,0.08);
+  --text-1: #e8f7ff;
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(-45deg, #0b132b, #144272, #0a9396, #38b000);
+  background-size: 300% 300%;
+  animation: gradientMove 28s ease infinite;
+  color: var(--text-1);
+  overflow-x: hidden;
+  letter-spacing: 0.3px;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* ===============================
+   Main Container
+   =============================== */
+.app {
+  width: 100%;
+  max-width: 1000px;
+  padding: 2rem;
+  z-index: 2;
+  position: relative;
+}
+
+/* Dark frosted glass look */
+.frosted {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(25px) saturate(160%);
+  -webkit-backdrop-filter: blur(25px) saturate(160%);
+  border-radius: 18px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.5),
+    inset 0 0 8px rgba(60, 200, 255, 0.08);
+  transition: 0.4s ease background, border, box-shadow, transform;
+  transform-origin: center;
+}
+
+.frosted:hover {
+  background: rgba(10, 30, 35, 0.7);
+  border-color: rgba(90, 255, 210, 0.25);
+  box-shadow: 0 8px 45px rgba(0, 255, 200, 0.15);
+  transform: translateY(-4px);
+}
+
+/* ===============================
+   Header
+   =============================== */
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #aefeff;
+  text-shadow: 0 0 12px rgba(0, 255, 220, 0.4);
+}
+
+.header .help {
+  opacity: 0.9;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  color: #b8e8ff;
+}
+
+/* ===============================
+   Text Fields / Controls
+   =============================== */
+.search-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.text-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(120, 255, 240, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #d8faff;
+  outline: none;
+  transition: 0.28s cubic-bezier(.2,.9,.2,1);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  caret-color: var(--accent-1);
+}
+
+.text-input::placeholder {
+  color: rgba(220, 255, 255, 0.45);
+  letter-spacing: 0.4px;
+}
+
+.text-input:focus {
+  border-color: rgba(100, 255, 220, 0.9);
+  background: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 0 20px rgba(60, 255, 220, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Button + Dropdown Styling */
+.controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+button,
+select {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.07);
+  color: #d9faff;
+  border-radius: 10px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.22s ease;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.4px;
+}
+
+button:hover,
+select:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(100, 255, 210, 0.4);
+  box-shadow: 0 0 8px rgba(90, 255, 210, 0.12);
+  transform: translateY(-2px);
+}
+
+button.recording {
+  background: rgba(0, 255, 160, 0.25);
+  border-color: rgba(0, 255, 160, 0.5);
+  box-shadow: 0 0 18px rgba(0, 255, 160, 0.18);
+  animation: pulseRecording 1.6s ease-in-out infinite;
+}
+
+@keyframes pulseRecording {
+  0% { box-shadow: 0 0 6px rgba(0,255,160,0.12); transform: scale(1); }
+  50% { box-shadow: 0 0 20px rgba(0,255,160,0.18); transform: scale(1.03); }
+  100% { box-shadow: 0 0 6px rgba(0,255,160,0.12); transform: scale(1); }
+}
+
+.search-btn {
+  background: linear-gradient(90deg, rgba(60, 220, 255, 0.3), rgba(50, 255, 170, 0.3));
+  border-color: rgba(50, 255, 180, 0.4);
+  text-transform: uppercase;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+  box-shadow: 0 6px 18px rgba(20, 180, 200, 0.06);
+}
+
+.search-btn:hover {
+  background: linear-gradient(90deg, rgba(60, 220, 255, 0.5), rgba(50, 255, 180, 0.5));
+  transform: scale(1.04);
+  box-shadow: 0 8px 24px rgba(50, 255, 200, 0.12);
+}
+
+/* ===============================
+   Filters
+   =============================== */
+.filters {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  opacity: 0.9;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.3px;
+}
+
+/* ===============================
+   Loading overlay & spinner
+   =============================== */
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 60;
+  background: linear-gradient(180deg, rgba(6,10,12,0.25), rgba(6,10,12,0.45));
+  backdrop-filter: blur(4px);
+}
+
+.loading-overlay.active {
+  display: flex;
+}
+
+/* spinner */
+.spinner {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  position: relative;
+  overflow: visible;
+}
+.spinner::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  border: 4px solid rgba(0,255,200,0.14);
+  border-top-color: var(--accent-1);
+  animation: spin 1.05s linear infinite;
+}
+.spinner small {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.8);
+  font-weight: 600;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* A subtle "card" loader used in place of each result while loading results */
+.result-card.loading {
+  opacity: 0.5;
+  transform: translateY(6px) scale(0.995);
+  pointer-events: none;
+}
+
+/* ===============================
+   Results Section + animations
+   =============================== */
+.results .meta {
+  margin-bottom: 1rem;
+  opacity: 0.85;
+  font-family: 'Poppins', sans-serif;
+  color: #aefeff;
+}
+
+.result-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Vue transition-group classes (enter/leave for list items) */
+.list-enter-active, .list-leave-active {
+  transition: all 360ms cubic-bezier(.2,.9,.2,1);
+  will-change: transform, opacity, filter;
+}
+.list-enter-from {
+  opacity: 0;
+  transform: translateY(14px) scale(0.995);
+  filter: blur(2px);
+}
+.list-enter-to {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+.list-leave-from {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.list-leave-to {
+  opacity: 0;
+  transform: translateY(8px) scale(0.995);
+  filter: blur(2px);
+}
+
+/* Card style */
+.result-card {
+  display: flex;
+  gap: 1rem;
+  padding: 1.2rem;
+  border-radius: 12px;
+  background: var(--card);
+  border: 1px solid var(--glass-border);
+  transition: 0.28s ease;
+  align-items: flex-start;
+  overflow: hidden;
+  position: relative;
+}
+
+/* gentle hover lift and gradient accent */
+.result-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(0,255,200,0.02), rgba(126,225,255,0.01));
+  mix-blend-mode: screen;
+  opacity: 0.9;
+}
+.result-card:hover {
+  border-color: rgba(90, 255, 220, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 8px 30px rgba(80, 255, 220, 0.10);
+  transform: translateY(-6px);
+}
+
+/* left column: play + waveform */
+.audio-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 96px;
+  min-width: 96px;
+}
+
+/* play button */
+.audio-left button {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  font-size: 1.2rem;
+  display: grid;
+  place-items: center;
+  transition: transform .18s ease, box-shadow .18s ease;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.audio-left button:hover { transform: scale(1.06); box-shadow: 0 8px 20px rgba(0,0,0,0.45); }
+
+/* waveform placeholder (wavesurfer or custom canvas) */
+.waveform {
+  width: 88%;
+  height: 40px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.03);
+  display: block;
+  margin-top: 6px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* for waveform library container */
+.waveform canvas,
+.waveform svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+/* small progress overlay on waveform when playing */
+.waveform .progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  background: linear-gradient(90deg, rgba(0,255,200,0.18), rgba(126,225,255,0.12));
+  pointer-events: none;
+}
+
+/* metadata and title area */
+.audio-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-weight: 700;
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #d6fff7;
+  font-size: 0.98rem;
+}
+
+.score {
+  font-size: 0.9rem;
+  color: #a0fff4;
+  background: rgba(0,0,0,0.08);
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.meta-row {
+  font-size: 0.9rem;
+  opacity: 0.78;
+  margin-top: 6px;
+  color: rgba(200,255,255,0.9);
+}
+
+.actions {
+  margin-top: 0.6rem;
+  display: flex;
+  gap: 0.6rem;
+}
+
+.actions button,
+.actions a {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  text-decoration: none;
+  color: #d9faff;
+  font-size: 0.85rem;
+  letter-spacing: 0.4px;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.actions button:hover,
+.actions a:hover {
+  background: linear-gradient(90deg, rgba(70, 230, 255, 0.14), rgba(50, 255, 180, 0.12));
+  transform: translateY(-2px);
+}
+
+/* transcript style */
+.transcript {
+  margin-top: 0.6rem;
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 8px;
+  padding: 0.8rem;
+  font-family: monospace;
+  font-size: 0.9rem;
+  overflow-x: auto;
+  color: #9ff;
+}
+
+/* ===============================
+   Footer
+   =============================== */
+.footer {
+  text-align: center;
+  opacity: 0.7;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  letter-spacing: 0.5px;
+  color: #b5fff5;
+}
+
+/* ===============================
+   Responsive Fixes
+   =============================== */
+@media (max-width: 900px) {
+  .audio-left { width: 84px; min-width: 84px; }
+  .waveform { height: 36px; }
+}
+
+@media (max-width: 700px) {
+  .result-card { flex-direction: column; gap: 0.8rem; }
+  .search-controls { gap: 0.9rem; }
+  .text-input { padding: 0.7rem 0.9rem; }
+  .controls-row { flex-direction: column; align-items: stretch; }
+  .audio-left { flex-direction: row; width: 100%; min-width: 0; justify-content: space-between; padding: 0 6px; }
+  .waveform { width: calc(100% - 110px); height: 36px; margin-left: 8px; }
+}

@@ -1,0 +1,45 @@
+version: "3.8"
+services:
+  embed:
+    build: .
+    container_name: scann_embed
+    command: ["python", "-m", "uvicorn", "embed_service.embed_service:app", "--host", "0.0.0.0", "--port", "8001", "--reload"]
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./:/home/appuser/app:rw
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  index:
+    build: .
+    container_name: scann_index
+    command: ["python", "-m", "uvicorn", "index_service.index_service:app", "--host", "0.0.0.0", "--port", "8002", "--reload"]
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./:/home/appuser/app:rw
+    depends_on:
+      - embed
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  backend:
+    build: .
+    container_name: scann_backend
+    command: ["python", "backend/app.py"]
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./:/home/appuser/app:rw
+    depends_on:
+      - embed
+      - index
+    environment:
+      - PYTHONUNBUFFERED=1
+
+# optional: uncomment to set compose to use the host network (less port mapping)
+# networks:
+#   default:
+#     external:
+#       name: host

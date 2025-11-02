@@ -1,0 +1,362 @@
+[
+  {
+    "id": "clip_0",
+    "title": "Demo clip 0",
+    "preview_url": "/media/previews/clip_0.mp3",
+    "start": 0,
+    "end": 6,
+    "duration": 6,
+    "source": "demo"
+  },
+  {
+    "id": "clip_1",
+    "title": "Demo clip 1",
+    "preview_url": "/media/previews/clip_1.mp3",
+    "start": 0,
+    "end": 7,
+    "duration": 7,
+    "source": "demo"
+  },
+  {
+    "id": "clip_2",
+    "title": "Demo clip 2",
+    "preview_url": "/media/previews/clip_2.mp3",
+    "start": 0,
+    "end": 8,
+    "duration": 8,
+    "source": "demo"
+  },
+  {
+    "id": "clip_3",
+    "title": "Demo clip 3",
+    "preview_url": "/media/previews/clip_3.mp3",
+    "start": 0,
+    "end": 9,
+    "duration": 9,
+    "source": "demo"
+  },
+  {
+    "id": "clip_4",
+    "title": "Demo clip 4",
+    "preview_url": "/media/previews/clip_4.mp3",
+    "start": 0,
+    "end": 10,
+    "duration": 10,
+    "source": "demo"
+  },
+  {
+    "id": "clip_5",
+    "title": "Demo clip 5",
+    "preview_url": "/media/previews/clip_5.mp3",
+    "start": 0,
+    "end": 11,
+    "duration": 11,
+    "source": "demo"
+  },
+  {
+    "id": "clip_6",
+    "title": "Demo clip 6",
+    "preview_url": "/media/previews/clip_6.mp3",
+    "start": 0,
+    "end": 12,
+    "duration": 12,
+    "source": "demo"
+  },
+  {
+    "id": "clip_7",
+    "title": "Demo clip 7",
+    "preview_url": "/media/previews/clip_7.mp3",
+    "start": 0,
+    "end": 13,
+    "duration": 13,
+    "source": "demo"
+  },
+  {
+    "id": "clip_8",
+    "title": "Demo clip 8",
+    "preview_url": "/media/previews/clip_8.mp3",
+    "start": 0,
+    "end": 6,
+    "duration": 6,
+    "source": "demo"
+  },
+  {
+    "id": "clip_9",
+    "title": "Demo clip 9",
+    "preview_url": "/media/previews/clip_9.mp3",
+    "start": 0,
+    "end": 7,
+    "duration": 7,
+    "source": "demo"
+  },
+  {
+    "id": "clip_10",
+    "title": "Demo clip 10",
+    "preview_url": "/media/previews/clip_10.mp3",
+    "start": 0,
+    "end": 8,
+    "duration": 8,
+    "source": "demo"
+  },
+  {
+    "id": "clip_11",
+    "title": "Demo clip 11",
+    "preview_url": "/media/previews/clip_11.mp3",
+    "start": 0,
+    "end": 9,
+    "duration": 9,
+    "source": "demo"
+  },
+  {
+    "id": "clip_12",
+    "title": "Demo clip 12",
+    "preview_url": "/media/previews/clip_12.mp3",
+    "start": 0,
+    "end": 10,
+    "duration": 10,
+    "source": "demo"
+  },
+  {
+    "id": "clip_13",
+    "title": "Demo clip 13",
+    "preview_url": "/media/previews/clip_13.mp3",
+    "start": 0,
+    "end": 11,
+    "duration": 11,
+    "source": "demo"
+  },
+  {
+    "id": "clip_14",
+    "title": "Demo clip 14",
+    "preview_url": "/media/previews/clip_14.mp3",
+    "start": 0,
+    "end": 12,
+    "duration": 12,
+    "source": "demo"
+  },
+  {
+    "id": "clip_15",
+    "title": "Demo clip 15",
+    "preview_url": "/media/previews/clip_15.mp3",
+    "start": 0,
+    "end": 13,
+    "duration": 13,
+    "source": "demo"
+  },
+  {
+    "id": "clip_16",
+    "title": "Demo clip 16",
+    "preview_url": "/media/previews/clip_16.mp3",
+    "start": 0,
+    "end": 6,
+    "duration": 6,
+    "source": "demo"
+  },
+  {
+    "id": "clip_17",
+    "title": "Demo clip 17",
+    "preview_url": "/media/previews/clip_17.mp3",
+    "start": 0,
+    "end": 7,
+    "duration": 7,
+    "source": "demo"
+  },
+  {
+    "id": "clip_18",
+    "title": "Demo clip 18",
+    "preview_url": "/media/previews/clip_18.mp3",
+    "start": 0,
+    "end": 8,
+    "duration": 8,
+    "source": "demo"
+  },
+  {
+    "id": "clip_19",
+    "title": "Demo clip 19",
+    "preview_url": "/media/previews/clip_19.mp3",
+    "start": 0,
+    "end": 9,
+    "duration": 9,
+    "source": "demo"
+  },
+  {
+    "id": "clip_20",
+    "title": "Demo clip 20",
+    "preview_url": "/media/previews/clip_20.mp3",
+    "start": 0,
+    "end": 10,
+    "duration": 10,
+    "source": "demo"
+  },
+  {
+    "id": "clip_21",
+    "title": "Demo clip 21",
+    "preview_url": "/media/previews/clip_21.mp3",
+    "start": 0,
+    "end": 11,
+    "duration": 11,
+    "source": "demo"
+  },
+  {
+    "id": "clip_22",
+    "title": "Demo clip 22",
+    "preview_url": "/media/previews/clip_22.mp3",
+    "start": 0,
+    "end": 12,
+    "duration": 12,
+    "source": "demo"
+  },
+  {
+    "id": "clip_23",
+    "title": "Demo clip 23",
+    "preview_url": "/media/previews/clip_23.mp3",
+    "start": 0,
+    "end": 13,
+    "duration": 13,
+    "source": "demo"
+  },
+  {
+    "id": "clip_24",
+    "title": "Demo clip 24",
+    "preview_url": "/media/previews/clip_24.mp3",
+    "start": 0,
+    "end": 6,
+    "duration": 6,
+    "source": "demo"
+  },
+  {
+    "id": "clip_25",
+    "title": "Demo clip 25",
+    "preview_url": "/media/previews/clip_25.mp3",
+    "start": 0,
+    "end": 7,
+    "duration": 7,
+    "source": "demo"
+  },
+  {
+    "id": "clip_26",
+    "title": "Demo clip 26",
+    "preview_url": "/media/previews/clip_26.mp3",
+    "start": 0,
+    "end": 8,
+    "duration": 8,
+    "source": "demo"
+  },
+  {
+    "id": "clip_27",
+    "title": "Demo clip 27",
+    "preview_url": "/media/previews/clip_27.mp3",
+    "start": 0,
+    "end": 9,
+    "duration": 9,
+    "source": "demo"
+  },
+  {
+    "id": "clip_28",
+    "title": "Demo clip 28",
+    "preview_url": "/media/previews/clip_28.mp3",
+    "start": 0,
+    "end": 10,
+    "duration": 10,
+    "source": "demo"
+  },
+  {
+    "id": "clip_29",
+    "title": "Demo clip 29",
+    "preview_url": "/media/previews/clip_29.mp3",
+    "start": 0,
+    "end": 11,
+    "duration": 11,
+    "source": "demo"
+  },
+  {
+    "id": "clip_30",
+    "title": "Demo clip 30",
+    "preview_url": "/media/previews/clip_30.mp3",
+    "start": 0,
+    "end": 12,
+    "duration": 12,
+    "source": "demo"
+  },
+  {
+    "id": "clip_31",
+    "title": "Demo clip 31",
+    "preview_url": "/media/previews/clip_31.mp3",
+    "start": 0,
+    "end": 13,
+    "duration": 13,
+    "source": "demo"
+  },
+  {
+    "id": "clip_32",
+    "title": "Demo clip 32",
+    "preview_url": "/media/previews/clip_32.mp3",
+    "start": 0,
+    "end": 6,
+    "duration": 6,
+    "source": "demo"
+  },
+  {
+    "id": "clip_33",
+    "title": "Demo clip 33",
+    "preview_url": "/media/previews/clip_33.mp3",
+    "start": 0,
+    "end": 7,
+    "duration": 7,
+    "source": "demo"
+  },
+  {
+    "id": "clip_34",
+    "title": "Demo clip 34",
+    "preview_url": "/media/previews/clip_34.mp3",
+    "start": 0,
+    "end": 8,
+    "duration": 8,
+    "source": "demo"
+  },
+  {
+    "id": "clip_35",
+    "title": "Demo clip 35",
+    "preview_url": "/media/previews/clip_35.mp3",
+    "start": 0,
+    "end": 9,
+    "duration": 9,
+    "source": "demo"
+  },
+  {
+    "id": "clip_36",
+    "title": "Demo clip 36",
+    "preview_url": "/media/previews/clip_36.mp3",
+    "start": 0,
+    "end": 10,
+    "duration": 10,
+    "source": "demo"
+  },
+  {
+    "id": "clip_37",
+    "title": "Demo clip 37",
+    "preview_url": "/media/previews/clip_37.mp3",
+    "start": 0,
+    "end": 11,
+    "duration": 11,
+    "source": "demo"
+  },
+  {
+    "id": "clip_38",
+    "title": "Demo clip 38",
+    "preview_url": "/media/previews/clip_38.mp3",
+    "start": 0,
+    "end": 12,
+    "duration": 12,
+    "source": "demo"
+  },
+  {
+    "id": "clip_39",
+    "title": "Demo clip 39",
+    "preview_url": "/media/previews/clip_39.mp3",
+    "start": 0,
+    "end": 13,
+    "duration": 13,
+    "source": "demo"
+  }
+]
